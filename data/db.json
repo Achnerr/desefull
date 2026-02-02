@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Admin User",
+      "email": "admin@crudtask.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "fullName": "Alex Morgan",
+      "email": "alex@crudtask.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 2,
+      "title": "Physics Lab Report: Quantum Mechanics",
+      "category": "Physics",
+      "priority": "Medium",
+      "status": "in progress",
+      "dueDate": "2023-10-23",
+      "description": "Complete lab report and submit on portal.",
+      "userId": 2,
+      "createdAt": "2023-10-02T12:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "History Essay: Industrial Revolution",
+      "category": "History",
+      "priority": "Low",
+      "status": "completed",
+      "dueDate": "2023-10-20",
+      "description": "Finalize and submit the essay.",
+      "userId": 2,
+      "createdAt": "2023-10-03T09:15:00.000Z"
+    },
+    {
+      "title": "nose",
+      "category": "Physics",
+      "priority": "High",
+      "status": "pending",
+      "dueDate": "11/10/2004",
+      "description": "asdasdasd",
+      "userId": 3,
+      "createdAt": "2026-02-02T13:57:34.711Z",
+      "id": 4
+    }
+  ]
+}

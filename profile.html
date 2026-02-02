@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUDZASO - Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="app-body" data-view="profile">
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="sidebar__brand">
+          <div class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img" aria-label="Logo">
+              <rect x="4" y="4" width="40" height="40" rx="10" />
+              <path
+                d="M20 14c4 2 6 6 6 10s-2 8-6 10M28 14c4 2 6 6 6 10s-2 8-6 10"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <circle cx="24" cy="24" r="3.5" />
+            </svg>
+          </div>
+          <div class="brand__name">CRUDZASO</div>
+        </div>
+
+        <nav class="nav">
+          <a class="nav__item" href="dashboard.html">
+            <span class="nav__icon">▦</span>
+            Dashboard
+          </a>
+          <a class="nav__item" href="my-tasks.html">
+            <span class="nav__icon">☑</span>
+            My Tasks
+          </a>
+          <a class="nav__item nav__item--active" href="profile.html">
+            <span class="nav__icon">👤</span>
+            Profile
+          </a>
+        </nav>
+
+        <div class="sidebar__footer">
+          <div class="mini-user">
+            <div class="mini-user__avatar"></div>
+            <div>
+              <div class="mini-user__name" data-profile-name data-session-name>Dr. Sarah J.</div>
+              <div class="mini-user__role">Admin</div>
+            </div>
+          </div>
+          <a class="link" href="index.html" data-logout>Salir</a>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="profile-header">
+          <h1>My Profile</h1>
+        </header>
+
+        <section class="profile-layout">
+          <article class="profile-card">
+            <div class="profile-card__cover"></div>
+            <div class="profile-card__body">
+              <div class="profile-card__avatar"></div>
+              <h2 data-profile-name data-session-name>Dr. Sarah Jenkins</h2>
+              <span class="profile-card__badge">System Admin</span>
+              <div class="profile-card__email">
+                <span class="email-icon">✉</span>
+                <span data-profile-email>sarah.jenkins@crudzaso.edu</span>
+              </div>
+              <div class="profile-card__divider"></div>
+              <div class="profile-card__stat">
+                <div class="profile-card__stat-value">154</div>
+                <div class="profile-card__stat-label">Tasks</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__header">
+              <h3>Personal Information</h3>
+              <button class="button-secondary button-secondary--icon" type="button">
+                ✎ Edit Profile
+              </button>
+            </div>
+            <div class="info-grid">
+              <div>
+                <div class="info-label">Full Name</div>
+                <div class="info-value">Sarah Jenkins</div>
+              </div>
+              <div>
+                <div class="info-label">Employee ID</div>
+                <div class="info-value">CZ-882103</div>
+              </div>
+              <div>
+                <div class="info-label">Phone</div>
+                <div class="info-value">+1 (555) 123-4567</div>
+              </div>
+              <div>
+                <div class="info-label">Department</div>
+                <div class="info-value">
+                  <span class="pill pill--amber">Computer Science</span>
+                </div>
+              </div>
+              <div>
+                <div class="info-label">Role Level</div>
+                <div class="info-value">Senior Administrator</div>
+              </div>
+              <div>
+                <div class="info-label">Join Date</div>
+                <div class="info-value">September 14, 2020</div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script src="script/app.js"></script>
+  </body>
+</html>

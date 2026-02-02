@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUDZASO - Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="app-body" data-view="dashboard">
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="sidebar__brand">
+          <div class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img" aria-label="Logo">
+              <rect x="4" y="4" width="40" height="40" rx="10" />
+              <path
+                d="M20 14c4 2 6 6 6 10s-2 8-6 10M28 14c4 2 6 6 6 10s-2 8-6 10"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <circle cx="24" cy="24" r="3.5" />
+            </svg>
+          </div>
+          <div class="brand__name">CRUDZASO</div>
+        </div>
+
+        <nav class="nav">
+          <a class="nav__item nav__item--active" href="dashboard.html">
+            <span class="nav__icon">▦</span>
+            Dashboard
+          </a>
+          <a class="nav__item" href="my-tasks.html">
+            <span class="nav__icon">☑</span>
+            My Tasks
+          </a>
+          <a class="nav__item" href="profile.html">
+            <span class="nav__icon">👤</span>
+            Profile
+          </a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar__breadcrumb">
+            <span>Dashboard</span>
+          </div>
+          <div class="topbar__right">
+            <button class="icon-pill" aria-label="Notifications">🔔</button>
+            <div class="user">
+              <div class="user__avatar">AM</div>
+              <div>
+                <div class="user__name" data-session-name>Alex Morgan</div>
+                <div class="user__role">Product Designer</div>
+              </div>
+              <span class="user__chevron">▾</span>
+            </div>
+            <a class="icon-pill" href="index.html" aria-label="Logout" data-logout>⤴</a>
+          </div>
+        </header>
+
+        <section class="hero">
+          <div>
+            <h1>Task Manager</h1>
+            <p>Overview of your current academic performance tasks.</p>
+          </div>
+          <a class="primary primary--small" href="create-task.html">+ New Task</a>
+        </section>
+
+        <section class="stats">
+          <article class="stat">
+            <div class="stat__header">
+              <span>Total Tasks</span>
+              <span class="stat__icon stat__icon--blue">▣</span>
+            </div>
+            <div class="stat__value">24</div>
+            <div class="stat__meta stat__meta--up">+12% from last week</div>
+          </article>
+          <article class="stat">
+            <div class="stat__header">
+              <span>Completed</span>
+              <span class="stat__icon stat__icon--green">✓</span>
+            </div>
+            <div class="stat__value">18</div>
+            <div class="stat__meta stat__meta--ok">On track</div>
+          </article>
+          <article class="stat">
+            <div class="stat__header">
+              <span>Pending</span>
+              <span class="stat__icon stat__icon--orange">◔</span>
+            </div>
+            <div class="stat__value">6</div>
+            <div class="stat__meta stat__meta--warn">2 High Priority</div>
+          </article>
+          <article class="stat">
+            <div class="stat__header">
+              <span>Overall Progress</span>
+              <span class="stat__icon stat__icon--purple">◴</span>
+            </div>
+            <div class="stat__value">75%</div>
+            <div class="stat__meta stat__meta--ok">Keep it up</div>
+          </article>
+        </section>
+
+        <section class="tasks">
+          <div class="tasks__toolbar">
+            <label class="search">
+              <span aria-hidden="true">🔍</span>
+              <input type="text" placeholder="Search tasks..." />
+            </label>
+            <div class="tabs">
+              <button class="tab tab--active" type="button" data-filter="all">All Tasks</button>
+              <button class="tab" type="button" data-filter="pending">Pending</button>
+              <button class="tab" type="button" data-filter="completed">Completed</button>
+            </div>
+          </div>
+
+          <div class="table">
+            <div class="table__row table__row--head">
+              <div>Task Name</div>
+              <div>Assignee</div>
+              <div>Status</div>
+              <div>Priority</div>
+              <div>Due Date</div>
+              <div>Actions</div>
+            </div>
+            <div class="table__row">
+              <div>Update Documentation</div>
+              <div class="assignee">
+                <span class="avatar">SL</span>
+                Sarah Lin
+              </div>
+              <div><span class="badge badge--info">In Progress</span></div>
+              <div><span class="dot dot--orange"></span> Medium</div>
+              <div>Oct 24, 2023</div>
+              <div class="actions">✎ 🗑</div>
+            </div>
+            <div class="table__row">
+              <div>Fix Login Authentication</div>
+              <div class="assignee">
+                <span class="avatar avatar--photo">RP</span>
+                Raj Patel
+              </div>
+              <div><span class="badge badge--warn">Pending</span></div>
+              <div><span class="dot dot--red"></span> High</div>
+              <div class="text--red">Oct 22, 2023</div>
+              <div class="actions">✎ 🗑</div>
+            </div>
+            <div class="table__row">
+              <div>Quarterly Review</div>
+              <div class="assignee">
+                <span class="avatar avatar--photo">MO</span>
+                Michelle O.
+              </div>
+              <div><span class="badge badge--ok">Completed</span></div>
+              <div><span class="dot dot--green"></span> Low</div>
+              <div>Oct 20, 2023</div>
+              <div class="actions">👁</div>
+            </div>
+            <div class="table__row">
+              <div>Database Optimization</div>
+              <div class="assignee">
+                <span class="avatar avatar--photo">CM</span>
+                Carlos M.
+              </div>
+              <div><span class="badge badge--info">In Progress</span></div>
+              <div><span class="dot dot--red"></span> High</div>
+              <div>Oct 25, 2023</div>
+              <div class="actions">✎ 🗑</div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script/app.js"></script>
+  </body>
+</html>
